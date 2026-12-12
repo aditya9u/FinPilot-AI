@@ -1,0 +1,82 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python compiled files and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.iml
+
+# Testing and code coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Python development tools
+.mypy_cache/
+.ruff_cache/
+.pytype_cache/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# AI and ML generated artifacts
+models/checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+
+# Local vector databases
+chroma_db/
+qdrant_storage/
+faiss_index/
+
+# Local datasets and user documents
+data/raw/
+data/private/
+uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
