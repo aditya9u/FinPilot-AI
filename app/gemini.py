@@ -1,12 +1,18 @@
+import os
+
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 load_dotenv()
 
 model = ChatGoogleGenerativeAI(
-    model="gemini-3.5-flash-lite"
+    model=os.environ["GEMINI_MODEL"]
 )
 
-response = model.invoke("What is personal finance?")
+def ask_gemini(question : str) -> str:
+    response = model.invoke(question)
+    return response.text
 
-print(response.content)
+if __name__ == "__main__":
+    answer = ask_gemini("What is personal finance");
+    print(answer)
